@@ -1,0 +1,22 @@
+[
+  { "pl": "pies", "en": "dog" },
+  { "pl": "kot", "en": "cat" },
+  { "pl": "dom", "en": "house" },
+  { "pl": "szkoła", "en": "school" },
+  { "pl": "kwiat", "en": "flower" },
+  { "pl": "drzewo", "en": "tree" },
+  { "pl": "woda", "en": "water" },
+  { "pl": "ogień", "en": "fire" },
+  { "pl": "ziemia", "en": "earth" },
+  { "pl": "powietrze", "en": "air" },
+  { "pl": "krzesło", "en": "chair" },
+  { "pl": "stół", "en": "table" },
+  { "pl": "okno", "en": "window" },
+  { "pl": "drzwi", "en": "door" },
+  { "pl": "miasto", "en": "city" },
+  { "pl": "samochód", "en": "car" },
+  { "pl": "droga", "en": "road" },
+  { "pl": "książka", "en": "book" },
+  { "pl": "telefon", "en": "phone" },
+  { "pl": "jabłko", "en": "apple" }
+]

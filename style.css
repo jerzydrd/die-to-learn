@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: sans-serif;
+  color: white;
+}
+
+#wrapper {
+  position: relative;
+}
+
+/* HUD */
+#hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+}
+
+#soundToggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+
+#questionModal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .2s;
+  z-index: 20;
+}
+
+#questionBox {
+  background: #222;
+  padding: 16px 20px;
+  border-radius: 8px;
+  min-width: 260px;
+  text-align: center;
+}
+
+#titleText {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+#controlsText {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  pointer-events: none;
+  opacity: 0.8;
+}
+@font-face {
+  font-family: "Pix32";
+  src: url("font/Pix32.ttf") format("truetype");
+}
+
+body,
+#hud,
+#round,
+#hearts,
+#controlsText,
+#titleText,
+#questionModal {
+  font-family: "Pix32", monospace;
+  image-rendering: pixelated;
+  -webkit-font-smoothing: none;
+  
+}
